@@ -1,6 +1,6 @@
 # 👋 ¡Hola! Soy Mateo Bragunde
 
-### 🚀 Desarrollador Full-Stack Jr. | React • Node.js • .NET • C#
+### 🚀 Desarrollador Full-Stack. | React • Node.js • .NET • C#
 
 Desarrollador Full-Stack con experiencia en el desarrollo de soluciones web integrales. Combino interfaces interactivas en el Front-End (React, JavaScript ES6+, Bootstrap, CSS3) con arquitecturas robustas en el Back-End (C# / .NET Core, Node.js, Java, SQL Server).
 

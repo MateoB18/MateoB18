@@ -93,29 +93,29 @@ Todos los proyectos presentados a continuación cuentan con repositorios públic
 
 Te invito a explorar su código fuente, documentación, funcionalidades y tecnologías utilizadas para conocer mi forma de trabajar, resolver problemas y desarrollar soluciones de software.
 
-### 🎮 GameTracker AI — Plataforma Full Stack
-
-Aplicación web interactiva desarrollada con React, JavaScript y Node.js. Integra la API de RAWG para ofrecer un catálogo de videojuegos y un asistente con inteligencia artificial para sugerencias personalizadas, gestión de avatar y personalización del perfil.
-
-`React` `JavaScript` `Node.js` `CSS3` `RAWG API` `Vercel`
-
 ### 📦 Roteo — Sistema de Gestión Interna
 
 Sistema empresarial desarrollado en C# y .NET. Implementa arquitectura en capas, DTOs, Mappers, Entity Framework Core y persistencia de datos mediante SQL Server.
 
 `C#` `.NET` `ASP.NET Core` `MVC` `Entity Framework Core` `SQL Server` `DTOs` `Mappers`
 
-### ✈️ Sistema Aeropuerto — Algoritmos y Estructuras de Datos
+### 🎮 GameTracker AI — Plataforma Full Stack
 
-Aplicación desarrollada en Java para la gestión dinámica de operaciones aeroportuarias. Implementa estructuras de datos genéricas, como listas, pilas y colas, aplicando encapsulamiento, abstracción y programación orientada a objetos.
+Aplicación web interactiva desarrollada con React, JavaScript y Node.js. Integra la API de RAWG para ofrecer un catálogo de videojuegos y un asistente con inteligencia artificial para sugerencias personalizadas, gestión de avatar y personalización del perfil.
 
-`Java` `NetBeans` `Estructuras de datos` `Pilas` `Colas` `POO`
+`React` `JavaScript` `Node.js` `CSS3` `RAWG API` `Vercel`
 
 ### 🏥 Clínica New Age — Base de Datos II
 
 Sistema de gestión clínica desarrollado en T-SQL, utilizando consultas complejas, procedimientos almacenados, triggers, vistas e índices para mantener la integridad de los datos y automatizar procesos.
 
 `SQL Server` `T-SQL` `Procedimientos almacenados` `Triggers` `Vistas` `Índices` `CTEs`
+
+### ✈️ Sistema Aeropuerto — Algoritmos y Estructuras de Datos
+
+Aplicación desarrollada en Java para la gestión dinámica de operaciones aeroportuarias. Implementa estructuras de datos genéricas, como listas, pilas y colas, aplicando encapsulamiento, abstracción y programación orientada a objetos.
+
+`Java` `NetBeans` `Estructuras de datos` `Pilas` `Colas` `POO`
 
 ---
 
@@ -131,7 +131,9 @@ Mi objetivo es integrarme a un equipo de desarrollo, aportar valor en proyectos 
 
 ## 📬 Contacto
 
-¿Tenés un proyecto en mente, buscás un desarrollador o querés conversar sobre oportunidades laborales? ¡Contactame!
+Estoy abierto a oportunidades laborales, propuestas profesionales y colaboraciones en proyectos de desarrollo de software.
+
+Podés contactarme a través de los siguientes canales:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1c3f7c?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/mateo-bragunde-dufour-627602361)
 [![Portfolio](https://img.shields.io/badge/Portfolio_Web-1c3f7c?style=for-the-badge&logo=githubpages&logoColor=white)](https://mateob18.github.io/)
